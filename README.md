@@ -6,4 +6,10 @@ A 2D escape-room style game built with HTML, CSS and JavaScript.
 - ## Tech Stack
 - HTML
 - CSS
-- JavaScript
+- JavaScript`
+-
+- `
+- ## Features
+- 2D escape-room gameplay
+- Puzzle-based levels
+- Runs in the browser
