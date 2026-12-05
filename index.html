@@ -272,6 +272,8 @@
     function startGame() {
       overlay.classList.add("hidden");
       state.running = true;
+      paused = false;
+      pauseBtn.textContent = "Pause";
       beep(660, 0.1, "triangle");
       canvas.focus();
     }
