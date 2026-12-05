@@ -465,7 +465,10 @@
       ctx.fill();
       ctx.lineWidth = 3;
       ctx.strokeStyle = unlocked ? "#2dd4bf" : "#64748b";
+      ctx.shadowColor = "#2dd4bf";
+      ctx.shadowBlur = unlocked ? 20 : 0;
       ctx.stroke();
+      ctx.shadowBlur = 0;
 
       for (const drone of state.drones) {
         ctx.beginPath();
