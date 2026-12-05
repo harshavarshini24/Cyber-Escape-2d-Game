@@ -394,6 +394,10 @@
           loadLevel(state.levelIdx + 1, true);
         } else {
           state.running = false;
+          if (state.score > best) {
+            best = state.score;
+            try { localStorage.setItem("cyberEscapeBest", String(best)); } catch (_) {}
+          }
           updateHud();
           showOverlay(
             "ESCAPE COMPLETE!",
