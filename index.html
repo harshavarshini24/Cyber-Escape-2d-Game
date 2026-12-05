@@ -370,6 +370,7 @@
         dy *= inv;
       }
 
+      // Move on each axis separately so walls block the player
       const nextX = Math.max(
         state.player.r + 6,
         Math.min(canvas.width - state.player.r - 6, state.player.x + dx * state.player.speed * dt)
