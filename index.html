@@ -262,6 +262,7 @@
       scoreVal.textContent = String(state.score).padStart(4, "0");
       bestVal.textContent = String(best).padStart(4, "0");
       timerVal.textContent = `${Math.max(0, state.timeLeft).toFixed(1)}s`;
+      timerVal.classList.toggle("warn", state.running && state.timeLeft <= 10);
     }
 
     function showOverlay(title, desc, btnText) {
